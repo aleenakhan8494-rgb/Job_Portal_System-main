@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Ensure form inputs show dark text even when the page uses a light text color scheme */
+  input,
+  textarea,
+  select {
+    color: #000;
+  }
+
+  ::placeholder {
+    color: rgba(0, 0, 0, 0.4);
+  }
+}
